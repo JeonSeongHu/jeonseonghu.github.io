@@ -581,33 +581,6 @@ body.layout-portfolio button {
    show their real cover image - kept hidden in case markup re-emits it. */
 .pf-pub-thumb-name { display: none; }
 
-/* Papers under review: no figure yet, so the hatched tile carries the
-   paper's short name, and the link row says what is still to come. */
-.pf-pub-thumb-soon {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0 12px;
-    text-align: center;
-    font-size: 15px;
-    font-weight: 500;
-    color: var(--pf-ink-3);
-    line-height: 1.3;
-
-    @media (max-width: 640px) {
-        font-size: 12px;
-        padding: 0 6px;
-    }
-}
-.pf-pub.is-upcoming:hover .pf-pub-thumb { border-color: var(--pf-hairline); }
-.pf-pub-soon {
-    color: var(--pf-ink-3);
-    font-size: 13px;
-}
-
 /* Featured publications keep their actual cover image but get a subtle
    blue tag to mark venue importance. Earlier the tile was a solid blue
    panel that hid the image - that hid every CVPR-class paper's figure. */
