@@ -93,6 +93,25 @@ lang: en
 
 	{% assign pubs = site.projects | where: "type", "publication" | sort: "date" | reverse %}
 	<div class="pf-pub-list">
+		{% for pub in site.data.upcoming %}
+		<article class="pf-pub is-upcoming">
+			<div class="pf-pub-thumb" aria-hidden="true">
+				<span class="pf-pub-thumb-soon">{{ pub.short_title }}</span>
+			</div>
+			<div class="pf-pub-body">
+				<div class="pf-pub-venue">{{ pub.venue }}</div>
+				<h3 class="pf-pub-title">{{ pub.title }}</h3>
+				<button type="button" class="pf-details" aria-expanded="false" aria-controls="pub-soon-more-{{ forloop.index }}">Details{% include icon.html name="chevron-down" size=14 %}</button>
+				<div class="pf-pub-more" id="pub-soon-more-{{ forloop.index }}">
+					<p class="pf-pub-authors">
+						{% assign authors = pub.authors | split: ", " %}
+						{% for author in authors %}{% if author contains "Seonghu Jeon" %}<span class="pf-pub-me">{{ author }}</span>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+					</p>
+					<div class="pf-pub-links"><span class="pf-pub-soon">Paper and code coming soon</span></div>
+				</div>
+			</div>
+		</article>
+		{% endfor %}
 		{% for pub in pubs limit: 4 %}
 		{% assign venue_lower = pub.venue | downcase %}
 		{% assign featured = false %}

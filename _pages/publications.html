@@ -20,15 +20,36 @@ lang: en
 {% assign grouped_pubs = publications | group_by_exp: "pub", "pub.date | date: '%Y'" %}
 
 {% for year_group in grouped_pubs %}
+{% assign upcoming = site.data.upcoming | where: "year", year_group.name %}
+{% assign entry_count = year_group.items.size | plus: upcoming.size %}
 <section class="pf-sec pf-pub-year-section" data-year="{{ year_group.name }}">
     <header class="pf-sec-head">
         <div class="pf-sec-lh">
             <h2 class="pf-sec-title">{{ year_group.name }}</h2>
         </div>
-        <span class="pf-sec-aside">{{ year_group.items | size }}{% if year_group.items.size == 1 %} entry{% else %} entries{% endif %}</span>
+        <span class="pf-sec-aside">{{ entry_count }}{% if entry_count == 1 %} entry{% else %} entries{% endif %}</span>
     </header>
 
     <div class="pf-pub-list">
+        {% for paper in upcoming %}
+        <article class="pf-pub is-upcoming"
+                 data-searchable="{{ paper.title | downcase }} {{ paper.short_title | downcase }} {{ paper.authors | downcase }} {{ paper.venue | downcase }} coming soon">
+            <div class="pf-pub-thumb" aria-hidden="true">
+                <span class="pf-pub-thumb-soon">{{ paper.short_title }}</span>
+            </div>
+            <div class="pf-pub-body">
+                <div class="pf-pub-venue">{{ paper.venue }}</div>
+                <h3 class="pf-pub-title">{{ paper.title }}</h3>
+                <p class="pf-pub-authors">
+                    {% assign authors = paper.authors | split: ", " %}
+                    {% for author in authors %}{% if author contains highlight_author %}<span class="pf-pub-me">{{ author }}</span>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+                </p>
+            </div>
+            <div class="pf-pub-links">
+                <span class="pf-pub-soon">Paper and code coming soon</span>
+            </div>
+        </article>
+        {% endfor %}
         {% for paper in year_group.items %}
         {% assign venue_lower = paper.venue | downcase %}
         {% assign featured = false %}
