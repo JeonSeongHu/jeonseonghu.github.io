@@ -31,6 +31,10 @@ body.layout-portfolio {
     /* Shared left rail: pub thumbnails, news dates, focus numbers and
        experience dates all sit in this column so every section's body
        text starts on the same vertical line. */
+    /* Site-wide tracking: every letter-spacing below adds this offset. */
+    --pf-track:    -0.01em;
+    /* Site-wide leading: body line-heights (1.4 and up) are scaled by this. */
+    --pf-leading:  0.94;
     --pf-rail:     128px;
     --pf-rail-gap: 28px;
 
@@ -42,8 +46,8 @@ body.layout-portfolio {
        to be defeated. */
     font-family: var(--pf-sans) !important;
     font-size: 15px;
-    line-height: 1.6;
-    letter-spacing: 0;
+    line-height: calc(1.6 * var(--pf-leading));
+    letter-spacing: var(--pf-track);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 
@@ -137,8 +141,8 @@ body.layout-portfolio button {
 }
 .pf-name {
     font-size: 15px;
-    font-weight: 600;
-    letter-spacing: -0.01em;
+    font-weight: 400;
+    letter-spacing: calc(-0.01em + var(--pf-track));
     line-height: normal;
     color: var(--pf-ink);
     white-space: nowrap;
@@ -182,7 +186,7 @@ body.layout-portfolio button {
     gap: 24px;
     font-size: 16px;
     font-weight: 400;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     line-height: normal;
     color: var(--pf-ink-3);
 
@@ -204,8 +208,8 @@ body.layout-portfolio button {
     color: var(--pf-ink-2);
     border: 1px solid var(--pf-hairline);
     font-size: 12.5px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     line-height: normal;
     padding: 6px 14px;
     border-radius: 9999px;
@@ -241,10 +245,10 @@ body.layout-portfolio button {
 
 .pf-eyebrow {
     font-size: 13px;
-    font-weight: 500;
-    line-height: 1.4;
+    font-weight: 400;
+    line-height: calc(1.4 * var(--pf-leading));
     color: var(--pf-blue);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     margin-bottom: 10px;
     display: block;
 }
@@ -252,9 +256,9 @@ body.layout-portfolio button {
 .pf-h1 {
     font-family: var(--pf-display);
     font-size: 40px;
-    font-weight: 600;
+    font-weight: 400;
     line-height: 1.1;
-    letter-spacing: -0.025em;
+    letter-spacing: calc(-0.025em + var(--pf-track));
     color: var(--pf-ink);
     margin-bottom: 16px;
     text-wrap: balance;
@@ -263,14 +267,14 @@ body.layout-portfolio button {
 .pf-deck {
     font-size: 17px;
     font-weight: 400;
-    line-height: 1.6;
+    line-height: calc(1.6 * var(--pf-leading));
     color: var(--pf-ink-2);
     max-width: 620px;
     text-wrap: pretty;
-    letter-spacing: -0.01em;
+    letter-spacing: calc(-0.01em + var(--pf-track));
     margin-bottom: 24px;
 
-    b { color: var(--pf-ink); font-weight: 600; }
+    b { color: var(--pf-ink); font-weight: 400; }
 
     a {
         color: var(--pf-blue);
@@ -290,11 +294,11 @@ body.layout-portfolio button {
 .pf-btn-primary,
 .pf-btn-secondary {
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 400;
     padding: 9px 18px;
     border-radius: 9999px;
     transition: opacity 0.12s ease, transform 0.12s ease, background 0.12s ease, color 0.12s ease;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -326,8 +330,8 @@ body.layout-portfolio button {
 }
 .pf-link {
     font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink);
     border-bottom: 1px solid var(--pf-ink-4);
     padding-bottom: 1px;
@@ -408,7 +412,7 @@ body.layout-portfolio button {
     font-size: 13.5px;
     font-weight: 400;
     color: var(--pf-blue);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     line-height: 1;
     text-align: left;
 }
@@ -416,9 +420,9 @@ body.layout-portfolio button {
     display: block;
     font-family: var(--pf-display);
     font-size: 25px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink);
-    letter-spacing: -0.02em;
+    letter-spacing: calc(-0.02em + var(--pf-track));
     line-height: 1.25;
     text-align: left;
     font-style: normal;
@@ -426,9 +430,9 @@ body.layout-portfolio button {
 }
 .pf-sec-aside {
     font-size: 11.5px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-4);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 .pf-sec-link {
     flex-shrink: 0;
@@ -436,7 +440,7 @@ body.layout-portfolio button {
     align-items: baseline;
     gap: 6px;
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-3);
     white-space: nowrap;
     transition: color 0.12s ease;
@@ -461,36 +465,36 @@ body.layout-portfolio button {
     gap: var(--pf-rail-gap);
     padding: 5px 0;
     font-size: 15px;
-    line-height: 1.6;
+    line-height: calc(1.6 * var(--pf-leading));
     align-items: baseline;
 }
 .pf-news-date {
     font-size: 13px;
     font-weight: 400;
     color: var(--pf-ink-4);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     font-variant-numeric: tabular-nums;
 }
 .pf-news-body {
     color: var(--pf-ink-2);
-    line-height: 1.6;
-    letter-spacing: -0.005em;
+    line-height: calc(1.6 * var(--pf-leading));
+    letter-spacing: calc(-0.005em + var(--pf-track));
     text-wrap: pretty;
 
-    b { color: var(--pf-ink); font-weight: 600; }
-    .pf-blue { color: var(--pf-blue); font-weight: 500; }
+    b { color: var(--pf-ink); font-weight: 400; }
+    .pf-blue { color: var(--pf-blue); font-weight: 400; }
 }
 .pf-news-item--oral .pf-news-body {
     color: var(--pf-ink-2);
 
     b {
         color: var(--pf-ink);
-        font-weight: 600;
+        font-weight: 400;
     }
 }
 .pf-oral-highlight {
     color: var(--pf-ink);
-    font-weight: 600;
+    font-weight: 400;
     text-decoration-line: underline;
     text-decoration-color: var(--pf-blue);
     text-decoration-thickness: 1px;
@@ -570,9 +574,9 @@ body.layout-portfolio button {
     left: 7px;
     z-index: 3;
     font-size: 9.5px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-3);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     background: #fff;
     padding: 2px 6px;
     border-radius: 3px;
@@ -593,7 +597,7 @@ body.layout-portfolio button {
     padding: 0 12px;
     text-align: center;
     font-size: 15px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-3);
     line-height: 1.3;
 
@@ -626,9 +630,9 @@ body.layout-portfolio button {
 }
 .pf-pub-venue {
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-3);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -637,7 +641,7 @@ body.layout-portfolio button {
     &.is-hi { color: var(--pf-blue); }
 }
 .pf-pub-venue.is-hi {
-    font-weight: 500;
+    font-weight: 400;
 }
 .pf-pub-pin { display: none; }
 .pf-oral-badge {
@@ -647,9 +651,9 @@ body.layout-portfolio button {
     color: var(--pf-blue);
     font-family: var(--pf-sans);
     font-size: inherit;
-    font-weight: 500;
+    font-weight: 400;
     font-style: normal;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     text-transform: none;
 
     &::before {
@@ -661,9 +665,9 @@ body.layout-portfolio button {
 }
 .pf-pub-title {
     font-size: 17px;
-    font-weight: 500;
-    line-height: 1.4;
-    letter-spacing: -0.012em;
+    font-weight: 400;
+    line-height: calc(1.4 * var(--pf-leading));
+    letter-spacing: calc(-0.012em + var(--pf-track));
     color: var(--pf-ink);
     text-wrap: pretty;
 
@@ -673,13 +677,13 @@ body.layout-portfolio button {
 .pf-pub-authors {
     font-size: 14px;
     color: var(--pf-ink-3);
-    line-height: 1.55;
-    letter-spacing: -0.005em;
+    line-height: calc(1.55 * var(--pf-leading));
+    letter-spacing: calc(-0.005em + var(--pf-track));
     text-wrap: pretty;
 
     .pf-pub-me {
         color: var(--pf-ink);
-        font-weight: 500;
+        font-weight: 400;
     }
 }
 .pf-pub-links {
@@ -699,7 +703,7 @@ body.layout-portfolio button {
         display: inline-flex;
         align-items: center;
         gap: 3px;
-        letter-spacing: 0;
+        letter-spacing: var(--pf-track);
 
         &:hover {
             color: var(--pf-blue);
@@ -768,21 +772,21 @@ body.layout-portfolio button {
 .pf-focus-num {
     font-family: var(--pf-mono);
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-blue);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     display: block;
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
 }
 .pf-focus-label,
 .pf-exp-role {
     display: block;
     font-family: var(--pf-sans);
     font-size: 16px;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--pf-ink);
-    letter-spacing: -0.01em;
-    line-height: 1.4;
+    letter-spacing: calc(-0.01em + var(--pf-track));
+    line-height: calc(1.4 * var(--pf-leading));
 }
 .pf-focus-desc,
 .pf-exp-detail {
@@ -790,9 +794,9 @@ body.layout-portfolio button {
     margin: 6px 0 0;
     font-size: 14.5px;
     color: var(--pf-ink-3);
-    line-height: 1.6;
+    line-height: calc(1.6 * var(--pf-leading));
     text-wrap: pretty;
-    letter-spacing: -0.005em;
+    letter-spacing: calc(-0.005em + var(--pf-track));
 }
 
 /* ============= Now card ============= */
@@ -809,24 +813,24 @@ body.layout-portfolio button {
 }
 .pf-now-tag {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     text-transform: uppercase;
     color: rgba(255, 255, 255, 0.75);
 }
 .pf-now-text {
     font-size: 15.5px;
     font-weight: 400;
-    letter-spacing: 0;
-    line-height: 1.45;
+    letter-spacing: var(--pf-track);
+    line-height: calc(1.45 * var(--pf-leading));
     color: #fff;
 
-    b { font-weight: 600; }
+    b { font-weight: 400; }
 }
 .pf-now-arrow {
     font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: rgba(255, 255, 255, 0.92);
     border-bottom: 1px solid rgba(255, 255, 255, 0.35);
     padding-bottom: 1px;
@@ -859,7 +863,7 @@ body.layout-portfolio button {
     color: var(--pf-ink-3);
     font-size: 14px;
     font-weight: 400;
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
 }
 /* Same treatment as .pf-news-date so the two date columns line up. */
 .pf-exp-time {
@@ -867,8 +871,8 @@ body.layout-portfolio button {
     font-size: 13px;
     font-weight: 400;
     color: var(--pf-ink-4);
-    line-height: 1.5;
-    letter-spacing: 0;
+    line-height: calc(1.5 * var(--pf-leading));
+    letter-spacing: var(--pf-track);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
@@ -897,8 +901,8 @@ body.layout-portfolio button {
     flex-wrap: wrap;
     font-size: 13px;
     color: var(--pf-ink-4);
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
 }
 .pf-foot-links {
     display: flex;
@@ -1078,7 +1082,7 @@ body.layout-portfolio button {
         margin-top: 24px;
         margin-bottom: 20px;
         font-size: 16px;
-        line-height: 1.6;
+        line-height: calc(1.6 * var(--pf-leading));
     }
     .pf-hero .pf-links {
         grid-column: 1 / -1;
@@ -1118,9 +1122,9 @@ body.layout-portfolio button {
 .pf-page-h1 {
     font-family: var(--pf-display);
     font-size: 40px;
-    font-weight: 600;
+    font-weight: 400;
     line-height: 1.1;
-    letter-spacing: -0.025em;
+    letter-spacing: calc(-0.025em + var(--pf-track));
     color: var(--pf-ink);
     margin-bottom: 16px;
     text-wrap: balance;
@@ -1128,14 +1132,14 @@ body.layout-portfolio button {
 .pf-page-deck {
     font-size: 17px;
     font-weight: 400;
-    line-height: 1.6;
+    line-height: calc(1.6 * var(--pf-leading));
     color: var(--pf-ink-2);
     max-width: 620px;
     text-wrap: pretty;
-    letter-spacing: -0.01em;
+    letter-spacing: calc(-0.01em + var(--pf-track));
     margin-bottom: 24px;
 
-    b { color: var(--pf-ink); font-weight: 600; }
+    b { color: var(--pf-ink); font-weight: 400; }
     a {
         color: var(--pf-blue);
         border-bottom: 1px solid var(--pf-blue-soft);
@@ -1153,7 +1157,7 @@ body.layout-portfolio button {
     text-align: center;
     color: var(--pf-ink-3);
     font-size: 14px;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     border-top: 1px solid var(--pf-hairline);
 }
 
@@ -1172,7 +1176,7 @@ body.layout-portfolio button {
     padding: 10px 14px;
     font: inherit;
     font-size: 14px;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink);
     background: var(--pf-canvas);
     border: 1px solid var(--pf-hairline);
@@ -1188,8 +1192,8 @@ body.layout-portfolio button {
 }
 .pf-search-count {
     font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink-4);
     font-variant-numeric: tabular-nums;
 }
@@ -1198,8 +1202,8 @@ body.layout-portfolio button {
 .pf-pub-fulltitle {
     font-size: 13.5px;
     color: var(--pf-ink-3);
-    line-height: 1.5;
-    letter-spacing: 0;
+    line-height: calc(1.5 * var(--pf-leading));
+    letter-spacing: var(--pf-track);
     text-wrap: pretty;
     margin-top: -2px;
 }
@@ -1216,8 +1220,8 @@ body.layout-portfolio button {
 .pf-filter-tag {
     font: inherit;
     font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink-3);
     background: transparent;
     border: 1px solid var(--pf-hairline);
@@ -1256,6 +1260,58 @@ body.layout-portfolio button {
     grid-template-columns: repeat(3, 1fr);
     gap: 32px 24px;
 }
+/* Highlighted project: three media tiles across the grid, then title, tags and a one-line description */
+.pf-proj-card.is-highlight {
+    grid-column: 1 / -1;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+.pf-proj-hl-media {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+.pf-proj-hl-cell {
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--pf-parchment);
+
+    img, video {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.35s ease;
+    }
+}
+.pf-proj-hl-media:hover .pf-proj-hl-cell img,
+.pf-proj-hl-media:hover .pf-proj-hl-cell video { transform: scale(1.02); }
+.pf-proj-hl-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: start;
+
+    .pf-proj-desc {
+        grid-column: 2 / -1;
+        margin: 0;
+        -webkit-line-clamp: unset;
+        line-clamp: unset;
+        display: block;
+    }
+}
+.pf-proj-hl-head {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .pf-proj-title { font-size: 18px; margin: 0; }
+    .pf-proj-title a { color: inherit; }
+}
+.pf-proj-card.is-highlight:hover .pf-proj-title { color: var(--pf-ink); }
+.pf-proj-hl-head .pf-proj-title a:hover { color: var(--pf-blue); }
 .pf-proj-card {
     display: flex;
     flex-direction: column;
@@ -1318,9 +1374,9 @@ body.layout-portfolio button {
     left: 8px;
     z-index: 3;
     font-size: 9.5px;
-    font-weight: 600;
+    font-weight: 400;
     text-transform: uppercase;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     color: var(--pf-blue);
     background: #fff;
     padding: 3px 7px;
@@ -1333,9 +1389,9 @@ body.layout-portfolio button {
 }
 .pf-proj-title {
     font-size: 15.5px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.42;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
+    line-height: calc(1.42 * var(--pf-leading));
     color: var(--pf-ink);
     transition: color 0.12s ease;
     text-wrap: pretty;
@@ -1344,8 +1400,8 @@ body.layout-portfolio button {
 .pf-proj-desc {
     font-size: 14.5px;
     color: var(--pf-ink-3);
-    line-height: 1.75;
-    letter-spacing: -0.005em;
+    line-height: calc(1.75 * var(--pf-leading));
+    letter-spacing: calc(-0.005em + var(--pf-track));
     text-wrap: pretty;
     display: -webkit-box;
     -webkit-line-clamp: 3;
@@ -1357,7 +1413,7 @@ body.layout-portfolio button {
     font-size: 12px;
     color: var(--pf-ink-4);
     font-style: italic;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 .pf-proj-tags {
     display: flex;
@@ -1376,7 +1432,7 @@ body.layout-portfolio button {
     transition: color 0.12s ease;
 
     &:hover { color: var(--pf-blue); }
-    &.is-active { color: var(--pf-blue); font-weight: 500; }
+    &.is-active { color: var(--pf-blue); font-weight: 400; }
     &:focus-visible {
         outline: 2px solid var(--pf-blue);
         outline-offset: 3px;
@@ -1405,8 +1461,8 @@ body.layout-portfolio button {
     a {
         display: block;
         font-size: 12.5px;
-        font-weight: 500;
-        letter-spacing: 0;
+        font-weight: 400;
+        letter-spacing: var(--pf-track);
         color: var(--pf-ink-3);
         transition: color 0.12s ease;
 
@@ -1436,17 +1492,17 @@ body.layout-portfolio button {
 }
 .pf-cv-when {
     font-size: 12.5px;
-    font-weight: 500;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink-4);
     font-variant-numeric: tabular-nums;
 }
 .pf-cv-what { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .pf-cv-name {
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--pf-ink);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     line-height: 1.35;
 }
 .pf-cv-sub {
@@ -1458,7 +1514,7 @@ body.layout-portfolio button {
 .pf-cv-detail {
     font-size: 14px;
     color: var(--pf-ink-3);
-    line-height: 1.68;
+    line-height: calc(1.68 * var(--pf-leading));
     text-wrap: pretty;
 }
 .pf-cv-bullets {
@@ -1474,7 +1530,7 @@ body.layout-portfolio button {
         padding-left: 14px;
         font-size: 14px;
         color: var(--pf-ink-3);
-        line-height: 1.68;
+        line-height: calc(1.68 * var(--pf-leading));
 
         &::before {
             content: '';
@@ -1501,8 +1557,8 @@ body.layout-portfolio button {
 }
 .pf-cv-pub-id {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     color: var(--pf-ink-4);
     padding-top: 2px;
     font-variant-numeric: tabular-nums;
@@ -1510,19 +1566,19 @@ body.layout-portfolio button {
 .pf-cv-pub-body { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .pf-cv-pub-title {
     font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.42;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
+    line-height: calc(1.42 * var(--pf-leading));
     color: var(--pf-ink);
     text-wrap: pretty;
 }
 .pf-cv-pub-authors {
     font-size: 13.5px;
     color: var(--pf-ink-3);
-    line-height: 1.65;
+    line-height: calc(1.65 * var(--pf-leading));
     text-wrap: pretty;
 }
-.pf-cv-me { color: var(--pf-blue); font-weight: 600; }
+.pf-cv-me { color: var(--pf-blue); font-weight: 400; }
 .pf-cv-pub-venue {
     font-size: 12.5px;
     color: var(--pf-ink-3);
@@ -1551,7 +1607,7 @@ body.layout-portfolio button {
         &:hover::after { transform: rotate(45deg); }
     }
 }
-.pf-cv-pub-venue-name { font-weight: 500; }
+.pf-cv-pub-venue-name { font-weight: 400; }
 
 /* CV honors */
 .pf-cv-honors {
@@ -1566,9 +1622,9 @@ body.layout-portfolio button {
     gap: 12px;
     font-size: 13.5px;
     color: var(--pf-ink-3);
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
 
-    strong { color: var(--pf-ink); font-weight: 600; }
+    strong { color: var(--pf-ink); font-weight: 400; }
     .pf-cv-when { font-size: 12px; flex-shrink: 0; }
 }
 
@@ -1586,8 +1642,8 @@ body.layout-portfolio button {
 }
 .pf-cv-skill-label {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     text-transform: uppercase;
     color: var(--pf-ink-4);
 }
@@ -1644,23 +1700,23 @@ body.layout-portfolio button {
 }
 .pf-blog-date {
     font-size: 12.5px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-4);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     font-variant-numeric: tabular-nums;
 }
 .pf-blog-cat {
     font-size: 11px;
     text-transform: uppercase;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     color: var(--pf-blue);
-    font-weight: 500;
+    font-weight: 400;
 }
 .pf-blog-title {
     font-size: 15.5px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.42;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
+    line-height: calc(1.42 * var(--pf-leading));
     color: var(--pf-ink);
     margin-bottom: 6px;
     text-wrap: pretty;
@@ -1669,8 +1725,8 @@ body.layout-portfolio button {
 .pf-blog-excerpt {
     font-size: 14.5px;
     color: var(--pf-ink-3);
-    line-height: 1.75;
-    letter-spacing: -0.005em;
+    line-height: calc(1.75 * var(--pf-leading));
+    letter-spacing: calc(-0.005em + var(--pf-track));
     text-wrap: pretty;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -1683,7 +1739,7 @@ body.layout-portfolio button {
     color: var(--pf-ink-4);
     text-align: right;
     font-variant-numeric: tabular-nums;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 
 .pf-blog-hero {
@@ -1707,7 +1763,7 @@ body.layout-portfolio button {
     color: var(--pf-ink-2);
     background: #fff;
     font-size: 12.5px;
-    font-weight: 500;
+    font-weight: 400;
     line-height: 1.2;
     transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
 
@@ -1784,17 +1840,17 @@ body.layout-portfolio button {
 
 .pf-blog-column-kicker {
     font-size: 10.5px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     text-transform: uppercase;
     color: var(--pf-blue);
 }
 
 .pf-blog-column-title {
     font-size: 17px;
-    font-weight: 600;
+    font-weight: 400;
     line-height: 1.3;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 
 .pf-blog-column-count {
@@ -1808,8 +1864,8 @@ body.layout-portfolio button {
     background: rgba(47, 88, 201, 0.08);
     color: var(--pf-blue);
     font-size: 11px;
-    font-weight: 600;
-    line-height: 20px;
+    font-weight: 400;
+    line-height: calc(20px * var(--pf-leading));
     text-align: center;
     font-variant-numeric: tabular-nums;
 }
@@ -1848,10 +1904,10 @@ body.layout-portfolio button {
 
     h2 {
         font-size: 13px;
-        font-weight: 700;
+        font-weight: 400;
         line-height: 1.35;
         color: var(--pf-ink);
-        letter-spacing: 0;
+        letter-spacing: var(--pf-track);
     }
 
     span {
@@ -1890,9 +1946,9 @@ body.layout-portfolio button {
     padding-top: 1px;
     color: var(--pf-ink-4);
     font-size: 12px;
-    font-weight: 500;
+    font-weight: 400;
     font-variant-numeric: tabular-nums;
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 
 .pf-blog-mini-body {
@@ -1903,9 +1959,9 @@ body.layout-portfolio button {
 .pf-blog-mini-title {
     color: var(--pf-ink);
     font-size: 13.5px;
-    font-weight: 650;
-    line-height: 1.45;
-    letter-spacing: 0;
+    font-weight: 400;
+    line-height: calc(1.45 * var(--pf-leading));
+    letter-spacing: var(--pf-track);
     text-wrap: pretty;
     transition: color 0.14s ease;
 }
@@ -1915,7 +1971,7 @@ body.layout-portfolio button {
     padding: 14px 0 2px;
     color: var(--pf-ink-4);
     font-size: 12.5px;
-    line-height: 1.6;
+    line-height: calc(1.6 * var(--pf-leading));
 }
 
 /* ============================================================
@@ -1967,7 +2023,7 @@ body.layout-portfolio button {
     .pf-page-deck {
         margin-bottom: 20px;
         font-size: 15px;
-        line-height: 1.72;
+        line-height: calc(1.72 * var(--pf-leading));
     }
 
     .pf-search {
@@ -2003,6 +2059,18 @@ body.layout-portfolio button {
         grid-template-columns: 1fr;
         gap: 0;
     }
+    .pf-proj-card.is-highlight {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 4px 0 22px;
+        border-top: 0;
+    }
+    .pf-proj-hl-media { grid-template-columns: minmax(0, 1fr); }
+    .pf-proj-hl-cell:not(:first-child) { display: none; }
+    .pf-proj-hl-cell { aspect-ratio: 4 / 3; }
+    .pf-proj-hl-info { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+    .pf-proj-hl-info .pf-proj-desc { grid-column: 1; }
     .pf-proj-card {
         display: grid;
         grid-template-columns: 112px minmax(0, 1fr);
@@ -2033,7 +2101,7 @@ body.layout-portfolio button {
     }
     .pf-proj-desc {
         font-size: 13.5px;
-        line-height: 1.55;
+        line-height: calc(1.55 * var(--pf-leading));
         -webkit-line-clamp: 2;
         line-clamp: 2;
     }
@@ -2067,7 +2135,7 @@ body.layout-portfolio button {
     gap: 14px;
     font-size: 13px;
     color: var(--pf-ink-3);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
 }
 .pf-post-cats {
     display: inline-flex;
@@ -2076,9 +2144,9 @@ body.layout-portfolio button {
 
     a {
         font-size: 11px;
-        letter-spacing: 0;
+        letter-spacing: var(--pf-track);
         text-transform: uppercase;
-        font-weight: 500;
+        font-weight: 400;
         color: var(--pf-blue);
         border: 1px solid var(--pf-hairline);
         padding: 4px 10px;
@@ -2119,16 +2187,16 @@ body.layout-portfolio button {
     display: block;
     margin-bottom: 4px;
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
-    line-height: 1.42;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
+    line-height: calc(1.42 * var(--pf-leading));
     text-transform: uppercase;
     color: var(--pf-ink-4);
 }
 .pf-project-meta-value {
     display: block;
     font-size: 13.5px;
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
     color: var(--pf-ink-2);
 }
 .pf-project-authors {
@@ -2138,12 +2206,12 @@ body.layout-portfolio button {
 .pf-project-authors-list {
     display: block;
     font-size: 14px;
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
     color: var(--pf-ink-3);
 }
 .pf-project-authors strong {
     color: var(--pf-blue);
-    font-weight: 500;
+    font-weight: 400;
 }
 .pf-project-links {
     display: flex;
@@ -2151,7 +2219,7 @@ body.layout-portfolio button {
     gap: 10px 18px;
     margin-top: 20px;
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 400;
 
     a {
         display: inline-flex;
@@ -2215,7 +2283,7 @@ body.layout-portfolio button {
 }
 .pf-post-back {
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink-3);
     transition: color 0.12s ease;
 
@@ -2223,14 +2291,14 @@ body.layout-portfolio button {
 }
 .pf-post-side-label {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     text-transform: uppercase;
     color: var(--pf-ink-4);
 }
 .pf-post-toc {
     font-size: 13px;
-    line-height: 1.5;
+    line-height: calc(1.5 * var(--pf-leading));
 
     ul, ol {
         list-style: none;
@@ -2256,7 +2324,7 @@ body.layout-portfolio button {
         transition: color 0.12s ease, border-color 0.12s ease;
 
         &:hover { color: var(--pf-ink); }
-        &.is-active { color: var(--pf-blue); border-left-color: var(--pf-blue); font-weight: 500; }
+        &.is-active { color: var(--pf-blue); border-left-color: var(--pf-blue); font-weight: 400; }
     }
 }
 .pf-post-toc-mobile {
@@ -2269,13 +2337,13 @@ body.layout-portfolio button {
 
     summary {
         font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0;
+        font-weight: 400;
+        letter-spacing: var(--pf-track);
         text-transform: uppercase;
         color: var(--pf-ink-2);
         cursor: pointer;
     }
-    ul, ol { margin: 12px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.6; }
+    ul, ol { margin: 12px 0 0; padding-left: 18px; font-size: 13.5px; line-height: calc(1.6 * var(--pf-leading)); }
     a { color: var(--pf-ink-2); &:hover { color: var(--pf-blue); } }
 }
 
@@ -2299,9 +2367,9 @@ body.layout-portfolio button {
    ============================================================ */
 .pf-prose {
     font-size: 17px;
-    line-height: 1.8;
+    line-height: calc(1.8 * var(--pf-leading));
     color: var(--pf-ink-2);
-    letter-spacing: 0;
+    letter-spacing: var(--pf-track);
     text-wrap: pretty;
     /* Comfortable measure for long-form Korean prose (~40 chars/line) */
     max-width: 680px;
@@ -2317,9 +2385,9 @@ body.layout-portfolio button {
     h1, h2, h3, h4, h5, h6 {
         font-family: var(--pf-display);
         color: var(--pf-ink);
-        font-weight: 700;
+        font-weight: 400;
         line-height: 1.25;
-        letter-spacing: 0;
+        letter-spacing: var(--pf-track);
         text-wrap: balance;
         scroll-margin-top: 80px;
     }
@@ -2331,13 +2399,13 @@ body.layout-portfolio button {
         border-top: 1px solid var(--pf-hairline);
     }
     h3 { font-size: 19px; line-height: 1.25; }
-    h4 { font-family: var(--pf-sans); font-size: 17px; font-weight: 700; line-height: 1.45; }
+    h4 { font-family: var(--pf-sans); font-size: 17px; font-weight: 400; line-height: calc(1.45 * var(--pf-leading)); }
     h5, h6 {
         font-family: var(--pf-sans);
         font-size: 13px;
-        font-weight: 500;
-        line-height: 1.45;
-        letter-spacing: 0;
+        font-weight: 400;
+        line-height: calc(1.45 * var(--pf-leading));
+        letter-spacing: var(--pf-track);
         text-transform: uppercase;
         color: var(--pf-ink-3);
     }
@@ -2373,7 +2441,7 @@ body.layout-portfolio button {
         &:hover { border-bottom-color: var(--pf-blue); }
     }
 
-    strong, b { color: var(--pf-ink); font-weight: 600; }
+    strong, b { color: var(--pf-ink); font-weight: 400; }
 
     em, i { font-style: italic; }
 
@@ -2440,7 +2508,7 @@ body.layout-portfolio button {
         label,
         output {
             font-size: 13.5px;
-            font-weight: 600;
+            font-weight: 400;
             color: var(--pf-ink);
             white-space: nowrap;
         }
@@ -2463,7 +2531,7 @@ body.layout-portfolio button {
         background: rgba(47, 88, 201, 0.035);
         color: var(--pf-ink-3);
         font-size: 12.5px;
-        line-height: 1.55;
+        line-height: calc(1.55 * var(--pf-leading));
     }
 
     /* Inline code only - scoped to NOT match code inside <pre> or rouge tables */
@@ -2491,7 +2559,7 @@ body.layout-portfolio button {
             border-bottom: 1px solid var(--pf-hairline);
         }
         th {
-            font-weight: 600;
+            font-weight: 400;
             color: var(--pf-ink);
             border-bottom-color: var(--pf-ink-4);
         }
@@ -2530,7 +2598,7 @@ body.layout-portfolio button {
 
     a {
         font-size: 12px;
-        font-weight: 500;
+        font-weight: 400;
         color: var(--pf-ink-3);
         background: var(--pf-parchment);
         padding: 4px 10px;
@@ -2570,17 +2638,17 @@ body.layout-portfolio button {
 }
 .pf-post-nav-label {
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0;
+    font-weight: 400;
+    letter-spacing: var(--pf-track);
     text-transform: uppercase;
     color: var(--pf-ink-4);
 }
 .pf-post-nav-title {
     font-size: 14px;
-    font-weight: 500;
+    font-weight: 400;
     color: var(--pf-ink);
-    line-height: 1.4;
-    letter-spacing: 0;
+    line-height: calc(1.4 * var(--pf-leading));
+    letter-spacing: var(--pf-track);
     transition: color 0.12s ease;
 }
 
@@ -2653,12 +2721,12 @@ body.layout-portfolio button {
     }
     .pf-pub-title {
         font-size: 15.5px;
-        line-height: 1.4;
+        line-height: calc(1.4 * var(--pf-leading));
         overflow-wrap: anywhere;
     }
     .pf-pub-authors {
         font-size: 13px;
-        line-height: 1.5;
+        line-height: calc(1.5 * var(--pf-leading));
     }
     .pf-pub-fulltitle { font-size: 12.5px; }
     .pf-pub-links {

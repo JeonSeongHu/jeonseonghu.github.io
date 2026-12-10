@@ -5,6 +5,11 @@ title: "Horang Studio"
 short_title: "Horang Studio"
 description: "AI profile-photo service for Korea University festivals. Ver 1 (Sep 2023) swapped each user's face into pre-generated presets; Ver 2 (May 2024) generated every portrait from the user's own photos with IP-Adapter, ControlNet, and ReActor. 2,000+ students served."
 image: "/assets/images/projects/horang-studio-thumb.webp"
+highlight_media:
+  - "/assets/images/projects/horang-hl-1.webp"
+  - "/assets/images/projects/horang-hl-2.webp"
+  - "/assets/video/horang-hl-3.mp4"
+highlight_desc: "AI profile-photo service for Korea University festivals, built on a diffusion pipeline and used by over 2,000 students."
 date: 2023-08-01
 tags: ["Generative AI", "Stable Diffusion", "IP-Adapter", "ControlNet", "Web Service"]
 categories: ["Generative Models", "Systems/Web"]

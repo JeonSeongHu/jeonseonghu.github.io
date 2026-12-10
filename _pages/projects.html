@@ -35,8 +35,32 @@ lang: en
 </section>
 
 <section class="pf-sec pf-sec--flush" id="projects">
+    {% assign hl_projects = sorted_projects | where_exp: "p", "p.highlight_media" %}
+    {% assign rest_projects = sorted_projects | where_exp: "p", "p.highlight_media == nil" %}
     <div class="pf-proj-grid">
-        {% for project in sorted_projects %}
+        {% for project in hl_projects %}
+        <article class="pf-proj-card is-highlight" data-tags="{% for category in project.categories %}{{ category | slugify }} {% endfor %}{% for tag in project.tags %}{{ tag | slugify }} {% endfor %}">
+            <a href="{{ project.url | relative_url }}" class="pf-proj-hl-media" aria-label="{{ project.title }}">
+                {% for m in project.highlight_media %}
+                <span class="pf-proj-hl-cell">{% assign ext = m | split: "." | last %}{% if ext == "mp4" %}<video autoplay loop muted playsinline preload="metadata" aria-hidden="true"><source src="{{ m }}" type="video/mp4"></video>{% else %}<img src="{{ m }}" alt="" loading="lazy">{% endif %}</span>
+                {% endfor %}
+            </a>
+            <div class="pf-proj-hl-info">
+                <div class="pf-proj-hl-head">
+                    <h3 class="pf-proj-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+                    {% if project.tags and project.tags.size > 0 %}
+                    <div class="pf-proj-tags">
+                        {% for tag in project.tags %}
+                        <button class="pf-proj-tag" type="button" data-tag="{{ tag | slugify }}">#{{ tag }}</button>
+                        {% endfor %}
+                    </div>
+                    {% endif %}
+                </div>
+                <p class="pf-proj-desc">{{ project.highlight_desc | default: project.description }}</p>
+            </div>
+        </article>
+        {% endfor %}
+        {% for project in rest_projects %}
         <article class="pf-proj-card" data-tags="{% for category in project.categories %}{{ category | slugify }} {% endfor %}{% for tag in project.tags %}{{ tag | slugify }} {% endfor %}">
             <a href="{{ project.url | relative_url }}" class="pf-proj-link">
                 <div class="pf-proj-thumb">
