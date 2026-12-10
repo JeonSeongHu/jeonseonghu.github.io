@@ -1,0 +1,14 @@
+# Papers released on arXiv but not yet accepted, listed at the top of their
+# year on /publications/ and at the top of Featured research on the home page.
+# They have no project page yet. When a paper is accepted, move it to
+# _projects/<slug>.md (type: publication) and delete it here.
+# Author lists follow the arXiv title blocks.
+# Teasers are Figure 1 of the local Overleaf clones.
+
+- short_title: "UCD"
+  title: "Unified Continuous Diffusion for Multimodal Modeling"
+  authors: "Jiho Park*, Sanghyun Lee*, Junwan Kim, Seonghu Jeon, Seungyeon Back, Jungbin Cho, Deva Ramanan†, Seungryong Kim†"
+  venue: "arXiv 2026"
+  year: "2026"
+  image: "/assets/images/projects/ucd-teaser.webp"
+  link: "https://arxiv.org/abs/2612.06732"

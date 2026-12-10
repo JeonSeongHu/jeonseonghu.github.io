@@ -8,6 +8,13 @@
 #   detail:    optional second line (paper title, role, ...)
 #   links:     optional list of {label, url}; url starting with "#" is an in-page jump
 
+- date: "2026.12"
+  category: Paper
+  text: '<b>UCD</b> was released on <span class="v">arXiv</span>.'
+  detail: 'Unified Continuous Diffusion for Multimodal Modeling'
+  links:
+    - { label: paper, url: "https://arxiv.org/abs/2612.06732" }
+
 - date: "2026.10"
   category: Education
   text: 'Moving to the <b>integrated M.S./Ph.D. program</b> at KAIST, starting Spring 2027.'
