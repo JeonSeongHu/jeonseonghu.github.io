@@ -4,7 +4,7 @@ type: project
 title: "Ghost Anatomy (Minha Park, 2025)"
 short_title: "Ghost Anatomy"
 description: "A new work by artist Minha Park that opens the black box of generative AI and dissects its 'second life' visually, shown in the group exhibition Second Life at Atelier Hermès Seoul. I took part as a programmer."
-image: ""
+image: "/assets/images/projects/ghost-anatomy.webp"
 date: 2025-07-25
 role: "Programmer"
 venue: "Second Life (두번째 삶), Atelier Hermès, Seoul, Jul 25 – Oct 5, 2025"
@@ -19,6 +19,8 @@ categories: ["Other"]
 It was shown in **Second Life** (《두번째 삶》), a group exhibition at **Atelier Hermès, Seoul**, from July 25 to October 5, 2025, together with works by four other artists and teams.
 
 I took part in the work as a **programmer**.
+
+![Ghost Anatomy (Minha Park, 2025). Photo courtesy of Hermès, via Harper's BAZAAR Korea](/assets/images/projects/ghost-anatomy.webp)
 
 ## Press
 
