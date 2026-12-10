@@ -121,7 +121,7 @@ lang: en
                     <div class="pf-cv-pub-body">
                         <div class="pf-cv-pub-title">Repurposing Geometric Foundation Models for Multi-view Diffusion</div>
                         <div class="pf-cv-pub-authors">Wooseok Jang, <strong class="pf-cv-me">Seonghu Jeon</strong>, Jisang Han, Jinhyeok Choi, Minkyung Kwon, Seungryong Kim, Saining Xie, Sainan Liu</div>
-                        <div class="pf-cv-pub-venue"><span class="pf-cv-pub-venue-name pf-blue">ECCV 2026, Long Oral Presentation</span>
+                        <div class="pf-cv-pub-venue"><span class="pf-cv-pub-venue-name pf-blue">ECCV 2026, Long Oral Presentation (top 0.3%)</span>
                             <a href="https://arxiv.org/abs/2603.22275" target="_blank" rel="noopener">paper</a>
                             <a href="https://cvlab-kaist.github.io/GLD/" target="_blank" rel="noopener">project</a>
                             <a href="https://github.com/cvlab-kaist/GLD/" target="_blank" rel="noopener">code</a>
@@ -323,373 +323,227 @@ lang: en
     </div>
 </div>
 
-<!-- Hidden: Modern CV for PDF export - Single-Column Layout -->
+<!-- Hidden: CV for PDF export (LaTeX-style single column) -->
 <div id="cv-pdf-source" style="display:none;">
     <div id="cv-pdf-content">
-        <!-- Header -->
-        <div class="p-header">
-            <div class="p-name">Seonghu Jeon</div>
-            <div class="p-tagline">Integrated M.S./Ph.D. Student at KAIST CVLAB, Research Intern at MAUM AI, Robotics Foundation Model development</div>
-            <div class="p-contact-row">
-                <a class="p-contact-item" href="mailto:seonghu.jeon@kaist.ac.kr"><img class="p-ico" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAC30lEQVR4nOyYTWgTQRTH35usBYk3ESv5AD15spWiNTl6EfTiwZvW5CDowUAFvfXQQ489KPFSEBrrx7kFRcGrJiiURk+eFJJG/KQFDZUm2fG91MPu7Dabz84G9gchyczs+5h5/9mdNWDIMWDICRLQTZCAboIEdOOawKFT6dH9++QDKeUZRDwIGqEYfgHim9qWuPZ1bfGH2o9qQzN4Q65Rzyj4CAlQRlEbK71+umFtF+pAmvl5vwXP0EzHZMOYV9uFc6g8C/7lnNrgkgAesf6TIC9SHa7DHsM+2be1jfQYUccJ8KCcX1rZrsrjppT3yGADBgz7YF/sk317jW9rG/324VGVvqYjp68shoxQjn6Pw2AomnUzXXn3+H27F3iugBU2XMofnQBp3qKZ+gN9ommLbLLtToJnHNtoPJmSNuMSlsnBzfXCUsXaHk1cjQjEBfp5AXrjOZXMdTf7CHgfEWw6KOUf2mL2TIDhGUIJM6XCsSzArGntiyXS5MDMksCi0AE7G4PIlAu5ZXvPrIgnPmUkwhwlcEC9Tk2grRJqGkK8G09+XiUdjFn7OIBORG4TqRI822Yf7MstePfYFNxWQA0AJGa3q+bMf3HbAvAQebFRbzhEevjEVHgkLOYAZYYCD0ELuloBK+yA6nJ6JIwfo5NT5619u4m8lUjZBttim17Bu8ej4LUCKixy06xnKm+f2G52FpGDm0gjk5ejQhhZVaRedCViL1qJ3ElrkXrRcwm50UrkVroRqRf9PtCMC0OsxhIpm8itIqW/Hdd5K/p+ImsKcUfklyLJ1A2kTRMFLlCtR10qtmcGdqTkGxtN9TMI9aVKdyU41OsmSEA3QQK6CRLQzdAn4LhN0qPoF/ApdAytqG3CZdQr8C34Um1xJFD7G7pDWXwHn8Evd39v4W213ZEAv8KWaJyk5XpBl22AZuiw9JM+K/R6fWKzmNtU+/v/fLvHBNuoboIEdBMkoJuhT+AfAAAA///QZ3sFAAAABklEQVQDAHbWVKkA716wAAAAAElFTkSuQmCC"/>seonghu.jeon@kaist.ac.kr</a>
-                <a class="p-contact-item" href="https://github.com/JeonSeongHu"><img class="p-ico" src="data:image/png;base64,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"/>JeonSeongHu</a>
-                <a class="p-contact-item" href="https://www.linkedin.com/in/seonghu-jeon-3a74402b1/"><img class="p-ico" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADCUlEQVR4nOyYTUhUURTH/+fOYFEgJZmhM7OIviAq7UObWbS1VREEQsEbaxNuopVghBFBu6BltdDUVhktXAQRQUapWRpuI+nDYYoypBSL0bmnk4XMxNw7aTbzHr4fDO/de859c/7vfrxzbxBCKOocUaBzIOyGB2Dwc07z+cTTrrtUFXOOBkDd8CJaHwqsCVffImA9PAltDUrw2+FVZMgH4XGWgwD+KNO+VwOjRFQhQ65GKqvhEuwCmG9Pq+DJ8b62yczqcCx+QoS0wQUok0HW2vG54J9kB/+Tsb6OdmZ0wgUYBcgbHswVfIb9AVyApQfoLSxoaKu9UBjnADGvgxUqgwswCuBfq40RAu2DCzDPAaJNof3x5ly2UF3jZpF4Bi6AIrE42xyY+Z687h65GSWoCrnfI9Wn4RLyfsikJ+rlUi83cCN+LrQ4eIKZHss1KUPys/RzpVRWElgWBlq7kCdZBczOqEjyWftYLls46vTK8DowHxLQI1/ow7l8I9F4iwR6ac6P+eJU6tvliaHuL7l8ZXdYqwhXREgU/ypgSWEMa6QbEv03X9ncEv2dg3KJhaPxDpl2DvKgbEZSKbaGlF00+jLr96nv6mC+4DNJp1Y0ST72Mp+fVQAHldlOCGQVObucydhA140PL9o/YQEkh65Ps+aWfH5WAUgFzT3Akg5lFok0lpjEQNcd+Z83Nh+7gP9EZO+xjaE6Z+dfORPft5kLuozKanSBCU1yW67mys5XuTS/6++8Zmojw2iYlPkjWrAekF1ck8ybVgmlfL6SqFR+V6tqnS2mdrJUJ2ChIKvQb/spk0UF0GCyzbBOwoJ9FdIltgToD5s5WSqrO14q6fcuy4N2mGxKqylYKEgPrA6oCKyYN0fBtJ60tSxID3Ca7HONeBUWif3BJbNmAZTdVrag5v01a3suzlRiMumV1pfop9NFxxdQbHwBxcYXUGx8AcUm79Gi2/GHULHxvAAluW4fPIpsoR6qNKgVHkUTnw1MJkZel4ZqRmQ/tU3qNsADyAHxoJwENso56qMfAAAA//8j/qgFAAAABklEQVQDALpl9DtLagHGAAAAAElFTkSuQmCC"/>LinkedIn</a>
-                <a class="p-contact-item" href="https://jeonseonghu.github.io"><img class="p-ico" src="data:image/png;base64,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"/>jeonseonghu.github.io</a>
+        <header class="c-head">
+            <div class="c-name">Seonghu Jeon</div>
+            <div class="c-updated">Last update: {{ site.time | date: "%B %-d, %Y" }}</div>
+            <div class="c-contact">
+                <a href="https://jeonseonghu.github.io"><img class="c-ico" src="data:image/png;base64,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" alt=""/>Personal Website</a>
+                <a href="https://scholar.google.com/citations?user=XavKlZQAAAAJ"><svg class="c-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.5 9.6V16c0 1.66 2.91 3 6.5 3s6.5-1.34 6.5-3v-3.4L12 16.2 5.5 12.6z" fill="#111"/></svg>Google Scholar</a>
+                <a href="https://github.com/JeonSeongHu"><img class="c-ico" src="data:image/png;base64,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" alt=""/>GitHub</a>
+                <a href="mailto:seonghu.jeon@kaist.ac.kr"><img class="c-ico" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAC30lEQVR4nOyYTWgTQRTH35usBYk3ESv5AD15spWiNTl6EfTiwZvW5CDowUAFvfXQQ489KPFSEBrrx7kFRcGrJiiURk+eFJJG/KQFDZUm2fG91MPu7Dabz84G9gchyczs+5h5/9mdNWDIMWDICRLQTZCAboIEdOOawKFT6dH9++QDKeUZRDwIGqEYfgHim9qWuPZ1bfGH2o9qQzN4Q65Rzyj4CAlQRlEbK71+umFtF+pAmvl5vwXP0EzHZMOYV9uFc6g8C/7lnNrgkgAesf6TIC9SHa7DHsM+2be1jfQYUccJ8KCcX1rZrsrjppT3yGADBgz7YF/sk317jW9rG/324VGVvqYjp68shoxQjn6Pw2AomnUzXXn3+H27F3iugBU2XMofnQBp3qKZ+gN9ommLbLLtToJnHNtoPJmSNuMSlsnBzfXCUsXaHk1cjQjEBfp5AXrjOZXMdTf7CHgfEWw6KOUf2mL2TIDhGUIJM6XCsSzArGntiyXS5MDMksCi0AE7G4PIlAu5ZXvPrIgnPmUkwhwlcEC9Tk2grRJqGkK8G09+XiUdjFn7OIBORG4TqRI822Yf7MstePfYFNxWQA0AJGa3q+bMf3HbAvAQebFRbzhEevjEVHgkLOYAZYYCD0ELuloBK+yA6nJ6JIwfo5NT5619u4m8lUjZBttim17Bu8ej4LUCKixy06xnKm+f2G52FpGDm0gjk5ejQhhZVaRedCViL1qJ3ElrkXrRcwm50UrkVroRqRf9PtCMC0OsxhIpm8itIqW/Hdd5K/p+ImsKcUfklyLJ1A2kTRMFLlCtR10qtmcGdqTkGxtN9TMI9aVKdyU41OsmSEA3QQK6CRLQzdAn4LhN0qPoF/ApdAytqG3CZdQr8C34Um1xJFD7G7pDWXwHn8Evd39v4W213ZEAv8KWaJyk5XpBl22AZuiw9JM+K/R6fWKzmNtU+/v/fLvHBNuoboIEdBMkoJuhT+AfAAAA///QZ3sFAAAABklEQVQDAHbWVKkA716wAAAAAElFTkSuQmCC" alt=""/>seonghu.jeon@kaist.ac.kr</a>
             </div>
-        </div>
+        </header>
 
-        <!-- Education -->
-        <div class="p-section">
-            <div class="p-section-title">Education</div>
-            <div class="p-edu">
-                <div class="p-edu-row">
-                    <span class="p-edu-name">Korea Advanced Institute of Science and Technology (KAIST)</span>
-                    <span class="p-edu-date">2026 &ndash; Present</span>
-                </div>
-                <div class="p-edu-detail">Integrated M.S./Ph.D. in Artificial Intelligence, Seoul. M.S. from Mar 2026, integrated program from Spring 2027</div>
-            </div>
-            <div class="p-edu">
-                <div class="p-edu-row">
-                    <span class="p-edu-name">Korea University</span>
-                    <span class="p-edu-date">2022 &ndash; 2026</span>
-                </div>
-                <div class="p-edu-detail">B.S. in Computer Science &amp; Engineering, Graduated with Great Honors, GPA 4.46 / 4.50</div>
-            </div>
-        </div>
+        <section class="c-sec">
+            <div class="c-title">Research Interests</div>
+            <p class="c-para">I explore intelligence, aiming to connect agentic robotics, 3D/4D world modeling, and human-robot interaction. My work so far spans multi-view generation, geometric foundation models, and visuomotor policy learning.</p>
+            <ul class="c-bullets">
+                <li>Agentic Robotics</li>
+                <li>3D &amp; 4D World Modeling</li>
+                <li>Human-Robot Interaction</li>
+            </ul>
+        </section>
 
-        <!-- Research Experience -->
-        <div class="p-section">
-            <div class="p-section-title">Research Experience</div>
-            <div class="p-entry">
-                <div class="p-entry-row">
-                    <span class="p-entry-org">MAUM AI, WoRV Division, Future Intelligence Lab</span>
-                    <span class="p-entry-date">Jul 2026 &ndash; Present</span>
-                </div>
-                <div class="p-entry-role">Research Intern</div>
-                <ul class="p-bullets">
+        <section class="c-sec">
+            <div class="c-title">Education</div>
+            <div class="c-entry">
+                <div class="c-row"><span class="c-strong">M.S. / Ph.D. Integrated Course in Artificial Intelligence</span><span class="c-date">Mar. 2026 &ndash;</span></div>
+                <div class="c-row"><span>Korea Advanced Institute of Science and Technology (KAIST)</span><span class="c-it">Advisor: Seungryong Kim</span></div>
+                <ul class="c-bullets"><li>M.S. from Mar. 2026, integrated M.S./Ph.D. program from Spring 2027.</li></ul>
+            </div>
+            <div class="c-entry">
+                <div class="c-row"><span class="c-strong">B.S. in Computer Science and Engineering</span><span class="c-date">2022 &ndash; Feb. 2026</span></div>
+                <div class="c-row"><span>Korea University</span></div>
+                <ul class="c-bullets"><li>GPA 4.46 / 4.50 (<em>Graduated with Great Honors</em>)</li></ul>
+            </div>
+        </section>
+
+        <section class="c-sec">
+            <div class="c-title">Research Experience</div>
+            <div class="c-entry">
+                <div class="c-row"><span><span class="c-strong">MAUM AI</span> | WoRV Division, Future Intelligence Lab</span><span class="c-date">Jul. 2026 &ndash; Present</span></div>
+                <div class="c-row"><span>Research Intern</span></div>
+                <ul class="c-bullets">
                     <li>Co-first author of COOK-E. Designed the cooking tasks and evaluation protocol; built the Sandwich task.</li>
                     <li>Co-first author of CollaParte. Designed the benchmark and method; trained policies and generated data.</li>
                     <li>Participating in Robotics Foundation Model development.</li>
                 </ul>
+                <div class="c-row"><span>Publications: [U2, U3]</span></div>
             </div>
-            <div class="p-entry">
-                <div class="p-entry-row">
-                    <span class="p-entry-org">CVLAB, Korea University &rarr; KAIST</span>
-                    <span class="p-entry-date">Dec 2023 &ndash; Feb 2026</span>
-                </div>
-                <div class="p-entry-role">Undergraduate Research Intern, Transferred with supervisor, Aug 2024</div>
-                <ul class="p-bullets">
+            <div class="c-entry">
+                <div class="c-row"><span><span class="c-strong">CVLAB</span> | Korea University &rarr; KAIST</span><span class="c-date">Dec. 2023 &ndash; Feb. 2026</span></div>
+                <div class="c-row"><span>Undergraduate Research Intern (<em>Advisor: Seungryong Kim</em>)</span></div>
+                <ul class="c-bullets">
+                    <li>Transferred to KAIST with advisor, Aug. 2024.</li>
                     <li>Multi-view diffusion with geometric foundation models (GLD, CAMEO) and flow matching (CSFM).</li>
                     <li>Co-first author of GAM, a robot policy built on a geometric foundation model.</li>
                 </ul>
+                <div class="c-row"><span>Publications: [C1, C2, C3, C4, W1]</span></div>
             </div>
-        </div>
+        </section>
 
-        <!-- Publications -->
-        <div class="p-section">
-            <div class="p-section-title">Publications</div>
-            <div class="p-note">C Conference, W Workshop, A arXiv/Under Review, * Equal contribution, &dagger; Corresponding author</div>
+        <section class="c-sec">
+            <div class="c-title">Publications</div>
+            <div class="c-legend">(C: Conference, W: Workshop, U: Under Review, *: Equal Contribution, &dagger;: Corresponding Author)</div>
 
-            <div class="p-pub">
-                <div class="p-pub-id">C4</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">Better Source, Better Flow: Learning Condition-Dependent Source Distribution for Flow Matching</div>
-                    <div class="p-pub-authors">Junwan Kim*, Jiho Park*, <span class="p-me">Seonghu Jeon</span>, Seungryong Kim&dagger;</div>
-                    <div class="p-pub-venue"><span class="p-venue-blue">NeurIPS 2026</span> <a href="https://arxiv.org/abs/2602.05951" class="p-link">Paper &nearr;</a> <a href="https://junwankimm.github.io/CSFM/" class="p-link">Project &nearr;</a> <a href="https://github.com/junwankimm/CSFM" class="p-link">Code &nearr;</a></div>
-                </div>
+            <div class="c-sub">Under Review</div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[U3] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</span></div>
+                <div class="c-authors">Jin Hyeon Kim*, <span class="c-me">Seonghu Jeon</span>*, Hyunkoo Lee*, Tongmin Kim*, Junsu Kim*, MinSeo Kim*, Jiwon Kang*, Junhyeok Choi*, Suhwan Choi*, Jaeyoon Jung*, Woojin Cheong*, Jaeeun Lee*, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, Sunghwan Hong&dagger;, Youngjae Yu&dagger;, Seungryong Kim&dagger;, Yunsung Lee&dagger;</div>
+                <div class="c-venue">Under Review</div>
             </div>
-            <div class="p-pub">
-                <div class="p-pub-id">C3</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">Repurposing Geometric Foundation Models for Multi-view Diffusion</div>
-                    <div class="p-pub-authors">Wooseok Jang, <span class="p-me">Seonghu Jeon</span>, Jisang Han, Jinhyeok Choi, Minkyung Kwon, Seungryong Kim, Saining Xie, Sainan Liu</div>
-                    <div class="p-pub-venue"><span class="p-venue-blue">ECCV 2026, Long Oral Presentation</span> <a href="https://arxiv.org/abs/2603.22275" class="p-link">Paper &nearr;</a> <a href="https://cvlab-kaist.github.io/GLD/" class="p-link">Project &nearr;</a> <a href="https://github.com/cvlab-kaist/GLD/" class="p-link">Code &nearr;</a></div>
-                </div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[U2] Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</span></div>
+                <div class="c-authors">Hyeongmin Lee*, <span class="c-me">Seonghu Jeon</span>*, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim&dagger;, Yunsung Lee&dagger;</div>
+                <div class="c-venue">Under Review</div>
             </div>
-            <div class="p-pub">
-                <div class="p-pub-id">C2</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">CAMEO: Correspondence-Attention Alignment for Multi-View Diffusion Models</div>
-                    <div class="p-pub-authors">Minkyung Kwon*, Jinhyeok Choi*, Jiho Park*, <span class="p-me">Seonghu Jeon</span>, Jinhyuk Jang, Junyoung Seo, Minseop Kwak, Jin-Hwa Kim&dagger;, Seungryong Kim&dagger;</div>
-                    <div class="p-pub-venue"><span class="p-venue-blue">CVPR 2026</span> <a href="https://arxiv.org/abs/2512.03045" class="p-link">Paper &nearr;</a> <a href="https://cvlab-kaist.github.io/CAMEO/" class="p-link">Project &nearr;</a> <a href="https://github.com/cvlab-kaist/CAMEO" class="p-link">Code &nearr;</a></div>
-                </div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[U1] Unified Continuous Diffusion for Multimodal Modeling</span><span class="c-links"><a href="https://arxiv.org/abs/2612.06732">Paper</a></span></div>
+                <div class="c-authors">Jiho Park*, Sanghyun Lee*, Junwan Kim, <span class="c-me">Seonghu Jeon</span>, Seungyeon Back, Jungbin Cho, Deva Ramanan&dagger;, Seungryong Kim&dagger;</div>
+                <div class="c-venue">arXiv preprint (<b>arXiv 2026</b>)</div>
             </div>
-            <div class="p-pub">
-                <div class="p-pub-id">C1</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">ReMoTE: A Benchmark for Object Motion Transfer</div>
-                    <div class="p-pub-authors"><span class="p-me">Seonghu Jeon</span>, Jinhyeok Choi, Junghyun Hwang, Seungryong Kim&dagger;</div>
-                    <div class="p-pub-venue">ITC-CSCC 2025 <a href="https://ieeexplore.ieee.org/document/11137589" class="p-link">Paper &nearr;</a></div>
-                </div>
-            </div>
-            <div class="p-pub">
-                <div class="p-pub-id">W1</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">Geometric Action Model for Robot Policy Learning</div>
-                    <div class="p-pub-authors">Jisang Han*, <span class="p-me">Seonghu Jeon*</span>, Jaewoo Jung, René Zurbrügg, Honggyu An, Tifanny Portela, Marco Hutter, Marc Pollefeys, Seungryong Kim†, Sunghwan Hong†</div>
-                    <div class="p-pub-venue"><span class="p-venue-blue">3DWM @ ECCV 2026</span> <a href="https://arxiv.org/abs/2606.17046" class="p-link">Paper &nearr;</a> <a href="https://cvlab-kaist.github.io/Geometric-Action-Model/" class="p-link">Project &nearr;</a> <a href="https://github.com/cvlab-kaist/Geometric-Action-Model" class="p-link">Code &nearr;</a></div>
-                </div>
-            </div>
-            <div class="p-pub">
-                <div class="p-pub-id">A3</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks</div>
-                    <div class="p-pub-authors">Jin Hyeon Kim*, <span class="p-me">Seonghu Jeon*</span>, Hyunkoo Lee*, Tongmin Kim*, Junsu Kim*, MinSeo Kim*, Jiwon Kang*, Junhyeok Choi*, Suhwan Choi*, Jaeyoon Jung*, Woojin Cheong*, Jaeeun Lee*, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, Sunghwan Hong&dagger;, Youngjae Yu&dagger;, Seungryong Kim&dagger;, Yunsung Lee&dagger;</div>
-                    <div class="p-pub-venue">Under review</div>
-                </div>
-            </div>
-            <div class="p-pub">
-                <div class="p-pub-id">A2</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</div>
-                    <div class="p-pub-authors">Hyeongmin Lee*, <span class="p-me">Seonghu Jeon*</span>, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim&dagger;, Yunsung Lee&dagger;</div>
-                    <div class="p-pub-venue">Under review</div>
-                </div>
-            </div>
-            <div class="p-pub">
-                <div class="p-pub-id">A1</div>
-                <div class="p-pub-body">
-                    <div class="p-pub-title">Unified Continuous Diffusion for Multimodal Modeling</div>
-                    <div class="p-pub-authors">Jiho Park*, Sanghyun Lee*, Junwan Kim, <span class="p-me">Seonghu Jeon</span>, Seungyeon Back, Jungbin Cho, Deva Ramanan&dagger;, Seungryong Kim&dagger;</div>
-                    <div class="p-pub-venue">arXiv 2026 <a href="https://arxiv.org/abs/2612.06732" class="p-link">Paper &nearr;</a></div>
-                </div>
-            </div>
-        </div>
 
-        <!-- Selected Projects -->
-        <div class="p-section">
-            <div class="p-section-title">Selected Projects</div>
-            <div class="p-proj">
-                <div class="p-proj-row">
-                    <span class="p-proj-name">Horang Studio</span>
-                    <span class="p-proj-org">Sponsored by Kakao Brain</span>
-                    <span class="p-proj-date">2023</span>
-                </div>
-                <div class="p-proj-desc">AI profile generation for 2,000+ university students using identity-preserving Stable Diffusion</div>
+            <div class="c-sub">Conference</div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[C4] Better Source, Better Flow: Learning Condition-Dependent Source Distribution for Flow Matching</span><span class="c-links"><a href="https://arxiv.org/abs/2602.05951">Paper</a> | <a href="https://junwankimm.github.io/CSFM/">Project Page</a> | <a href="https://github.com/junwankimm/CSFM">Code</a></span></div>
+                <div class="c-authors">Junwan Kim*, Jiho Park*, <span class="c-me">Seonghu Jeon</span>, Seungryong Kim&dagger;</div>
+                <div class="c-venue">Conference on Neural Information Processing Systems (<b>NeurIPS 2026</b>)</div>
             </div>
-            <div class="p-proj">
-                <div class="p-proj-row">
-                    <span class="p-proj-name">LDMs for Domain Adaptation</span>
-                    <span class="p-proj-org">CVLAB &times; Hyundai Mobis</span>
-                    <span class="p-proj-date">2023</span>
-                </div>
-                <div class="p-proj-desc">Industry-university collaboration; led AIKU team under CVLAB for ControlNet-conditioned LDMs for sim-to-real translation</div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[C3] Repurposing Geometric Foundation Models for Multi-view Diffusion</span><span class="c-links"><a href="https://arxiv.org/abs/2603.22275">Paper</a> | <a href="https://cvlab-kaist.github.io/GLD/">Project Page</a> | <a href="https://github.com/cvlab-kaist/GLD/">Code</a></span></div>
+                <div class="c-authors">Wooseok Jang, <span class="c-me">Seonghu Jeon</span>, Jisang Han, Jinhyeok Choi, Minkyung Kwon, Seungryong Kim, Saining Xie, Sainan Liu</div>
+                <div class="c-venue">European Conference on Computer Vision (<b>ECCV 2026</b>) <span class="c-hi">(Long Oral, top 0.3% of submissions)</span></div>
             </div>
-        </div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[C2] CAMEO: Correspondence-Attention Alignment for Multi-View Diffusion Models</span><span class="c-links"><a href="https://arxiv.org/abs/2512.03045">Paper</a> | <a href="https://cvlab-kaist.github.io/CAMEO/">Project Page</a> | <a href="https://github.com/cvlab-kaist/CAMEO">Code</a></span></div>
+                <div class="c-authors">Minkyung Kwon*, Jinhyeok Choi*, Jiho Park*, <span class="c-me">Seonghu Jeon</span>, Jinhyuk Jang, Junyoung Seo, Minseop Kwak, Jin-Hwa Kim&dagger;, Seungryong Kim&dagger;</div>
+                <div class="c-venue">Conference on Computer Vision and Pattern Recognition (<b>CVPR 2026</b>)</div>
+            </div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[C1] ReMoTE: A Benchmark for Object Motion Transfer</span><span class="c-links"><a href="https://ieeexplore.ieee.org/document/11137589">Paper</a></span></div>
+                <div class="c-authors"><span class="c-me">Seonghu Jeon</span>, Jinhyeok Choi, Junghyun Hwang, Seungryong Kim&dagger;</div>
+                <div class="c-venue">International Technical Conference on Circuits/Systems, Computers and Communications (<b>ITC-CSCC 2025</b>)</div>
+            </div>
 
-        <!-- Honors & Awards -->
-        <div class="p-section">
-            <div class="p-section-title">Honors &amp; Awards</div>
-            <div class="p-honors-grid">
-                <div class="p-honor"><span class="p-honor-name"><strong>2nd Prize</strong> &mdash; Undergraduate AI Paper Competition (IEIE)</span><span class="p-honor-date">2025</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>Sangah Scholarship</strong> (Merit-based)</span><span class="p-honor-date">2024</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>National Science and Technology Scholarship</strong> &mdash; KOSAF</span><span class="p-honor-date">2024</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>Woonhae Scholarship</strong> (Merit-based)</span><span class="p-honor-date">2024</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>Grand Prize</strong> &mdash; InThon (KU College of Informatics)</span><span class="p-honor-date">2023</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>1st Prize</strong> &mdash; Korea-Yonsei University Datathon</span><span class="p-honor-date">2023</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>President's List</strong> (2 Semesters) &mdash; Korea University</span><span class="p-honor-date">2023 Spring, Fall</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>Dean's List</strong> &mdash; Korea University</span><span class="p-honor-date">2022</span></div>
-                <div class="p-honor"><span class="p-honor-name"><strong>Semester High Honors</strong> (7 Semesters) &mdash; Korea University</span><span class="p-honor-date">2022 &ndash; 2025</span></div>
+            <div class="c-sub">Workshop</div>
+            <div class="c-pub">
+                <div class="c-row"><span class="c-strong">[W1] Geometric Action Model for Robot Policy Learning</span><span class="c-links"><a href="https://arxiv.org/abs/2606.17046">Paper</a> | <a href="https://cvlab-kaist.github.io/Geometric-Action-Model/">Project Page</a> | <a href="https://github.com/cvlab-kaist/Geometric-Action-Model">Code</a></span></div>
+                <div class="c-authors">Jisang Han*, <span class="c-me">Seonghu Jeon</span>*, Jaewoo Jung, Ren&eacute; Zurbr&uuml;gg, Honggyu An, Tifanny Portela, Marco Hutter, Marc Pollefeys, Seungryong Kim&dagger;, Sunghwan Hong&dagger;</div>
+                <div class="c-venue">ECCV 2026 Workshop on 3D World Models (<b>3DWM @ ECCV 2026</b>)</div>
             </div>
-        </div>
+        </section>
 
-        <!-- Skills -->
-        <div class="p-section">
-            <div class="p-section-title">Skills</div>
-            <div class="p-tags-row">
-                <span class="p-tag-label">Core</span><span class="p-tag">Python</span><span class="p-tag">C/C++</span><span class="p-tag">PyTorch</span>
-                <span class="p-tag-sep"></span>
-                <span class="p-tag-label">Tools</span><span class="p-tag">Git</span><span class="p-tag">Figma</span><span class="p-tag">Photoshop</span>
-                <span class="p-tag-sep"></span>
-                <span class="p-tag-label">Exp.</span><span class="p-tag">JavaScript</span><span class="p-tag">React</span>
-                <span class="p-tag-sep"></span>
-                <span class="p-tag-label">Lang.</span><span class="p-tag">Korean (Native)</span><span class="p-tag">English</span>
+        <section class="c-sec">
+            <div class="c-title">Selected Projects</div>
+            <div class="c-entry">
+                <div class="c-row"><span><span class="c-strong">Horang Studio</span> | <em>Sponsored by Kakao Brain</em></span><span class="c-date">2023</span></div>
+                <div class="c-row"><span>AI profile generation for 2,000+ university students using identity-preserving Stable Diffusion.</span></div>
             </div>
-        </div>
+            <div class="c-entry">
+                <div class="c-row"><span><span class="c-strong">LDMs for Domain Adaptation</span> | <em>CVLAB &times; Hyundai Mobis</em></span><span class="c-date">2023</span></div>
+                <div class="c-row"><span>Industry-university collaboration; led AIKU team under CVLAB for ControlNet-conditioned LDMs for sim-to-real translation.</span></div>
+            </div>
+        </section>
 
-        <!-- Coursework -->
-        <div class="p-section">
-            <div class="p-section-title">Coursework</div>
-            <div class="p-compact-text">
-                <div class="p-cw-line"><span class="p-cw-cat">AI/ML</span> Machine Learning, Deep Learning, Reinforcement Learning, NLP</div>
-                <div class="p-cw-line"><span class="p-cw-cat">Vision</span> Computer Vision, Computer Graphics</div>
-                <div class="p-cw-line"><span class="p-cw-cat">Core</span> Data Structures, Algorithms, Information Theory, HCI</div>
+        <section class="c-sec">
+            <div class="c-title">Honors</div>
+            <div class="c-entry">
+                <div class="c-row"><span><span class="c-strong">2nd Prize</span>, <em>Undergraduate AI Paper Competition (IEIE)</em></span><span class="c-date">2025</span></div>
+                <div class="c-row"><span class="c-it">- Paper: Revisiting Flow-Conditioned Motion Transfer via Pseudo-Flow and Consecutive Local Attention</span></div>
             </div>
-        </div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Sangah Scholarship</span>, <em>Merit-based</em></span><span class="c-date">2024</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">National Science and Technology Scholarship</span>, <em>KOSAF</em></span><span class="c-date">2024</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Woonhae Scholarship</span>, <em>Merit-based</em></span><span class="c-date">2024</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Grand Prize</span>, <em>InThon, KU College of Informatics</em></span><span class="c-date">2023</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">1st Prize</span>, <em>Korea-Yonsei University Datathon</em></span><span class="c-date">2023</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">President's List</span>, <em>Korea University</em></span><span class="c-date">2023 Spring, Fall</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Dean's List</span>, <em>Korea University</em></span><span class="c-date">2022</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Semester High Honors</span>, <em>Korea University (7 semesters)</em></span><span class="c-date">2022 &ndash; 2025</span></div></div>
+        </section>
 
-        <!-- Community -->
-        <div class="p-section">
-            <div class="p-section-title">Community</div>
-            <div class="p-community-list">
-                <div class="p-community-item"><span class="p-community-name">Korean @ ECCV 2026 &mdash; Co-organizer</span><span class="p-community-date">2026</span></div>
-                <div class="p-community-item"><span class="p-community-name">AttentionX 7th Cohort</span><span class="p-community-date">Mar 2026 &ndash; Present</span></div>
-                <div class="p-community-item"><span class="p-community-name">AIKU (Korea University AI Society) &mdash; President, Academic Administrator, Founding Member</span><span class="p-community-date">Jul 2022 &ndash; Feb 2026</span></div>
-                <div class="p-community-item"><span class="p-community-name">Google Developer Groups on Campus, Korea University &mdash; DevRel Lead, AI Core Member</span><span class="p-community-date">Sep 2022 &ndash; Feb 2026</span></div>
-                <div class="p-community-item"><span class="p-community-name">Korea University College of Informatics Student Council &mdash; PR &amp; Communication</span><span class="p-community-date">Apr 2024 &ndash; Dec 2024</span></div>
-                <div class="p-community-item"><span class="p-community-name">Korea University Central Student Council &mdash; PR &amp; Communication</span><span class="p-community-date">Apr 2024 &ndash; Dec 2024</span></div>
-            </div>
-        </div>
+        <section class="c-sec">
+            <div class="c-title">Community</div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Korean @ ECCV 2026</span>, <em>Co-organizer</em></span><span class="c-date">2026</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">AttentionX</span>, <em>7th Cohort</em></span><span class="c-date">Mar. 2026 &ndash; Present</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">AIKU (Korea University AI Society)</span>, <em>President, Academic Administrator, Founding Member</em></span><span class="c-date">Jul. 2022 &ndash; Feb. 2026</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Google Developer Groups on Campus, Korea University</span>, <em>DevRel Lead, AI Core Member</em></span><span class="c-date">Sep. 2022 &ndash; Feb. 2026</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Korea University College of Informatics Student Council</span>, <em>PR &amp; Communication</em></span><span class="c-date">Apr. 2024 &ndash; Dec. 2024</span></div></div>
+            <div class="c-entry c-one"><div class="c-row"><span><span class="c-strong">Korea University Central Student Council</span>, <em>PR &amp; Communication</em></span><span class="c-date">Apr. 2024 &ndash; Dec. 2024</span></div></div>
+        </section>
+
+        <section class="c-sec">
+            <div class="c-title">Skills</div>
+            <div class="c-row"><span><span class="c-strong">Programming</span>: Python, C/C++, PyTorch, JavaScript, React</span></div>
+            <div class="c-row"><span><span class="c-strong">Tools</span>: Git, Figma, Photoshop</span></div>
+            <div class="c-row"><span><span class="c-strong">Languages</span>: Korean (Native), English</span></div>
+            <div class="c-row"><span><span class="c-strong">Coursework</span>: Machine Learning, Deep Learning, Reinforcement Learning, NLP, Computer Vision, Computer Graphics, Data Structures, Algorithms, Information Theory, HCI</span></div>
+        </section>
     </div>
 </div>
 
 <style>
-/* ===== Modern CV PDF, aligned with portfolio typography ===== */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
-@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+/* ===== CV PDF: LaTeX-style single column, serif ===== */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap');
 
 #cv-pdf-content {
-    font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Inter", system-ui, -apple-system, "Helvetica Neue", sans-serif;
-    color: #111827;
+    font-family: "Source Serif 4", "Noto Serif", Georgia, "Times New Roman", serif;
+    color: #111;
     background: #fff;
     /* Top and bottom page margins (12mm) come from the PDF page itself, so
        the content flows onto page 2 with the same margin as page 1. */
-    padding: 2mm 16mm 0;
+    padding: 2mm 19mm 0;
     width: 210mm;
     box-sizing: border-box;
-    font-size: 8.5pt;
-    line-height: 1.5;
+    font-size: 9pt;
+    line-height: 1.33;
     letter-spacing: 0;
-    font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
 }
 #cv-pdf-content * { box-sizing: border-box; }
+#cv-pdf-content a { color: inherit; text-decoration: none; }
+#cv-pdf-content .c-title, #cv-pdf-content .c-sub { font-family: inherit; letter-spacing: 0; }
 
-/* --- Header --- */
-.p-header {
-    margin-bottom: 14px;
-    padding-bottom: 12px;
-    border-bottom: 0.5px solid #E5E7EB;
-}
-.p-name {
-    font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Inter", system-ui, sans-serif;
-    font-size: 25pt; font-weight: 600; color: #111827;
-    letter-spacing: 0; line-height: 1;
-}
-.p-tagline {
-    font-size: 9pt; color: #6B7280; font-weight: 400;
-    margin-top: 4px; letter-spacing: 0;
-}
-.p-contact-row {
-    display: flex; gap: 16px; margin-top: 10px;
-    flex-wrap: wrap; align-items: center;
-}
-.p-contact-item {
-    display: inline-flex; align-items: center; gap: 4px;
-    font-size: 7.5pt; color: #374151;
-    text-decoration: none; white-space: nowrap;
-}
-.p-ico { width: 10px; height: 10px; opacity: 0.55; flex-shrink: 0; }
+.c-head { margin-bottom: 8px; }
+.c-name { font-size: 20pt; font-weight: 700; line-height: 1.15; }
+.c-updated { font-size: 8pt; color: #8a8a8a; margin-top: 4px; }
+.c-contact { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font-size: 8.5pt; }
+.c-contact a { display: inline-flex; align-items: center; gap: 4px; }
+.c-ico, .c-contact img { width: 10px; height: 10px; display: inline-block; }
 
-/* --- Section --- */
-.p-section { margin-bottom: 4px; }
-/* Keep each entry whole when the content runs onto the next page. */
-.p-pub, .p-entry, .p-proj { break-inside: avoid; page-break-inside: avoid; }
-.p-section-title { break-after: avoid; page-break-after: avoid; }
-
-/* --- Page 2 break --- */
-.p-page-break {
-    page-break-before: always;
-    break-before: page;
-    margin-top: 0;
-    padding-top: 14mm;
+.c-sec { margin-top: 9px; }
+.c-title {
+    font-size: 11pt; font-weight: 700; margin: 0 0 5px;
+    padding-bottom: 2px; border-bottom: 1.2px solid #111;
+    break-after: avoid; page-break-after: avoid;
 }
-.p-section-title {
-    font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Inter", system-ui, sans-serif;
-    font-size: 14pt; font-weight: 700;
-    letter-spacing: 0; color: #111827;
-    margin-top: 18px; margin-bottom: 7px; padding-bottom: 5px;
-    border-bottom: 1px solid #E5E7EB;
-}
-.p-section:first-of-type .p-section-title { margin-top: 0; }
+.c-sub { font-size: 9.5pt; font-weight: 700; margin: 8px 0 4px; break-after: avoid; page-break-after: avoid; }
+.c-para { margin: 0 0 3px; }
+.c-legend { font-size: 7.5pt; margin: 0 0 4px; }
 
-/* --- Education --- */
-.p-edu { margin-bottom: 10px; }
-.p-edu-row { display: flex; justify-content: space-between; align-items: baseline; }
-.p-edu-name { font-size: 9pt; font-weight: 500; color: #111827; }
-.p-edu-date { font-size: 7.5pt; color: #9CA3AF; font-weight: 400; white-space: nowrap; margin-left: 12px; }
-.p-edu-detail { font-size: 8.5pt; color: #6B7280; margin-top: 1px; }
+.c-entry, .c-pub { margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }
+.c-row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+.c-row > span:first-child { min-width: 0; }
+.c-entry.c-one { margin-bottom: 2px; }
+.c-strong { font-weight: 700; }
+.c-date { white-space: nowrap; flex-shrink: 0; }
+.c-it { font-style: italic; white-space: nowrap; }
+.c-row > .c-it:first-child { white-space: normal; }
 
-/* --- Research / Entries --- */
-.p-entry { margin-bottom: 8px; }
-.p-entry-row { display: flex; justify-content: space-between; align-items: baseline; }
-.p-entry-org { font-size: 9pt; font-weight: 500; color: #111827; }
-.p-entry-date { font-size: 7.5pt; color: #9CA3AF; white-space: nowrap; margin-left: 12px; }
-.p-entry-role { font-size: 8.5pt; color: #6B7280; font-style: italic; margin-top: 1px; }
+.c-bullets { margin: 1px 0 1px; padding-left: 14px; }
+.c-bullets li { margin: 0; }
 
-/* --- Bullets --- */
-.p-bullets { margin: 3px 0 0 16px; padding: 0; }
-.p-bullets li { font-size: 8.5pt; line-height: 1.55; margin-bottom: 1px; color: #374151; }
-
-/* --- Publications --- */
-.p-note { font-size: 6pt; color: #9CA3AF; margin-bottom: 5px; letter-spacing: 0; }
-.p-pub { display: flex; gap: 6px; margin-bottom: 10px; }
-.p-pub-id {
-    font-size: 6.5pt; font-weight: 600; color: #2F58C9;
-    min-width: 18px; padding-top: 1px;
-    font-family: "Inter", "Pretendard Variable", "Pretendard", ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-.p-pub-body { flex: 1; min-width: 0; }
-.p-pub-title { font-size: 8.5pt; font-weight: 500; color: #111827; line-height: 1.35; }
-.p-pub-authors { font-size: 8pt; color: #6B7280; line-height: 1.52; margin-top: 1px; }
-.p-pub-venue { font-size: 7.5pt; color: #9CA3AF; margin-top: 1px; }
-.p-venue-blue { color: #2F58C9; font-weight: 600; }
-.p-me { font-weight: 600; color: #111827; }
-.p-link {
-    font-size: 7pt; color: #2F58C9; text-decoration: none;
-    font-weight: 600; margin-left: 4px; letter-spacing: 0;
-    border-bottom: 1px dotted #2F58C9; padding-bottom: 0.5px;
-}
-
-/* --- Projects --- */
-.p-proj { margin-bottom: 10px; }
-.p-proj-row { display: flex; align-items: baseline; gap: 0; }
-.p-proj-name { font-size: 8.5pt; font-weight: 500; color: #111827; white-space: nowrap; }
-.p-proj-org { font-size: 7.5pt; color: #9CA3AF; margin-left: 8px; white-space: nowrap; }
-.p-proj-date { font-size: 7.5pt; color: #9CA3AF; margin-left: auto; flex-shrink: 0; }
-.p-proj-desc { font-size: 8pt; color: #4B5563; line-height: 1.5; margin-top: 1px; }
-
-/* --- Honors --- */
-.p-honors-grid {
-    display: grid; grid-template-columns: 1fr 1fr;
-    gap: 6px 32px;
-}
-.p-honor { display: flex; justify-content: space-between; align-items: baseline; }
-.p-honor-name { font-size: 8pt; color: #6B7280; line-height: 1.5; font-weight: 400; }
-.p-honor-name strong { font-weight: 600; color: #111827; }
-.p-honor-date { font-size: 7pt; color: #9CA3AF; white-space: nowrap; margin-left: 8px; flex-shrink: 0; }
-
-/* --- Tags row --- */
-.p-tags-row {
-    display: flex; flex-wrap: wrap; gap: 3px; align-items: center;
-    margin-top: 4px;
-}
-.p-tag-label {
-    font-size: 6pt; font-weight: 600; color: #9CA3AF;
-    text-transform: uppercase; letter-spacing: 0;
-    margin-right: 2px;
-}
-.p-tag {
-    display: inline-block; padding: 1px 6px;
-    background: #F3F4F6; border-radius: 3px;
-    font-size: 7pt; color: #374151; font-weight: 500;
-    line-height: 1.6;
-}
-.p-tag-sep { width: 8px; }
-
-.p-compact-text { font-size: 8pt; color: #4B5563; line-height: 1.6; margin-top: 3px; }
-/* --- Community --- */
-.p-community-list { margin-top: 2px; }
-.p-community-item { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3px; }
-.p-community-name { font-size: 8pt; color: #374151; font-weight: 500; }
-.p-community-date { font-size: 7pt; color: #9CA3AF; white-space: nowrap; margin-left: 12px; flex-shrink: 0; }
-
-.p-cw-line { margin-bottom: 2px; }
-.p-cw-cat {
-    font-weight: 600; color: #9CA3AF; font-size: 6.5pt;
-    text-transform: uppercase; letter-spacing: 0;
-    margin-right: 4px;
-}
+.c-pub .c-row .c-strong { font-weight: 700; }
+.c-links { white-space: nowrap; flex-shrink: 0; font-size: 8pt; color: #1f5fbf; }
+#cv-pdf-content .c-links a { color: #1f5fbf; }
+.c-authors { margin-top: 1px; }
+.c-me { font-weight: 700; font-style: italic; text-decoration: underline; text-underline-offset: 1.5px; }
+.c-venue { font-style: italic; margin-top: 1px; }
+.c-venue b { font-weight: 700; }
+.c-hi { color: #d93025; font-style: normal; }
 </style>
 
 <script>
@@ -748,7 +602,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 btn.disabled = false;
             }
 
-            loadHtml2pdf().then(function() {
+            var fontsReady = (document.fonts && document.fonts.load)
+                ? Promise.all([
+                    document.fonts.load('400 9pt "Source Serif 4"'),
+                    document.fonts.load('700 9pt "Source Serif 4"'),
+                    document.fonts.load('italic 400 9pt "Source Serif 4"')
+                  ]).catch(function() {})
+                : Promise.resolve();
+            Promise.all([loadHtml2pdf(), fontsReady]).then(function() {
                 const source = document.getElementById('cv-pdf-content').cloneNode(true);
                 source.style.display = 'block';
 
@@ -758,7 +619,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     image: { type: 'jpeg', quality: 0.98 },
                     html2canvas: { scale: 2, useCORS: true },
                     jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
-                    pagebreak: { mode: ['css', 'legacy'], avoid: ['.p-pub', '.p-entry', '.p-proj', '.p-section-title'] }
+                    pagebreak: { mode: ['css', 'legacy'], avoid: ['.c-pub', '.c-entry', '.c-title', '.c-sub'] }
                 };
 
                 return html2pdf().set(opt).from(source).save();

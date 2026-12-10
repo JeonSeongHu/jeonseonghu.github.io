@@ -1556,8 +1556,8 @@ body.layout-portfolio button {
 /* CV honors */
 .pf-cv-honors {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px 32px;
+    grid-template-columns: 1fr;
+    gap: 8px;
 }
 .pf-cv-honor {
     display: flex;
