@@ -92,8 +92,31 @@ lang: en
 	</header>
 
 	{% assign pubs = site.projects | where: "type", "publication" | sort: "date" | reverse %}
+	{% assign feat = site.data.upcoming | where: "featured", true %}
+	{% assign pub_slots = 4 | minus: feat.size %}
 	<div class="pf-gallery">
-		{% for pub in pubs limit: 4 %}
+		{% for pub in feat %}
+		{% assign main_link = pub.project_link | default: pub.link %}
+		<article class="pf-gcard">
+			{% if main_link %}<a class="pf-gcard-media" href="{{ main_link }}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{% else %}<div class="pf-gcard-media" aria-hidden="true">{% endif %}
+				{% if pub.image and pub.image != "" %}<img src="{{ pub.image }}" alt="" loading="lazy">{% endif %}
+			{% if main_link %}</a>{% else %}</div>{% endif %}
+			<div class="pf-gcard-body">
+				<div class="pf-gcard-venue"><span>{{ pub.venue }}</span></div>
+				<h3 class="pf-gcard-title">{% if main_link %}<a href="{{ main_link }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+				<p class="pf-gcard-authors">
+					{% assign authors = pub.authors | split: ", " %}
+					{% for author in authors %}{% if author contains "Seonghu Jeon" %}<span class="pf-pub-me">{{ author }}</span>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+				</p>
+				<div class="pf-gcard-links">
+					{% if pub.link and pub.link != "" %}<a href="{{ pub.link }}" target="_blank" rel="noopener">paper</a>{% endif %}
+					{% if pub.project_link and pub.project_link != "" %}<a href="{{ pub.project_link }}" target="_blank" rel="noopener">project</a>{% endif %}
+					{% if pub.code and pub.code != "" %}<a href="{{ pub.code }}" target="_blank" rel="noopener">code</a>{% endif %}
+				</div>
+			</div>
+		</article>
+		{% endfor %}
+		{% for pub in pubs limit: pub_slots %}
 		<article class="pf-gcard">
 			<a class="pf-gcard-media" href="{{ site.baseurl }}{{ pub.url }}" tabindex="-1" aria-hidden="true">
 				{% if pub.image and pub.image != "" %}<img src="{{ pub.image }}" alt="" loading="lazy">{% endif %}

@@ -47,7 +47,8 @@ lang: en
             </div>
             <div class="pf-pub-links">
                 {% if paper.link and paper.link != "" %}<a href="{{ paper.link }}" target="_blank" rel="noopener">paper</a>{% endif %}
-                <span class="pf-pub-soon">Code coming soon</span>
+                {% if paper.project_link and paper.project_link != "" %}<a href="{{ paper.project_link }}" target="_blank" rel="noopener">project</a>{% endif %}
+                {% if paper.code and paper.code != "" %}<a href="{{ paper.code }}" target="_blank" rel="noopener">code</a>{% elsif paper.coming_soon %}<span class="pf-pub-soon">Coming soon</span>{% else %}<span class="pf-pub-soon">Code coming soon</span>{% endif %}
             </div>
         </article>
         {% endfor %}
