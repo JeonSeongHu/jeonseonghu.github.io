@@ -93,7 +93,7 @@ lang: en
 
 	{% assign pubs = site.projects | where: "type", "publication" | sort: "date" | reverse %}
 	{% assign feat = site.data.upcoming | where: "featured", true %}
-	{% assign pub_slots = 4 | minus: feat.size %}
+	{% assign pub_slots = 6 | minus: feat.size %}
 	<div class="pf-gallery">
 		{% for pub in feat %}
 		{% assign main_link = pub.project_link | default: pub.link %}
