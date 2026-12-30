@@ -1010,22 +1010,20 @@
 
 /* Core contributor mark in author lists */
 .pf-pub-authors sup,
+.pf-cv-pub-authors sup,
 .pf-gcard-authors sup {
     font-size: 0.5em;
     line-height: 0;
     vertical-align: 0.6em;
 }
 
-/* With an odd number of cards, the first one spans both gallery columns:
-   teaser on the left column, text on the right. */
-@media (min-width: 641px) {
-    .pf-gallery > .pf-gcard:first-child:nth-last-child(odd) {
-        grid-column: 1 / -1;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 28px;
-        align-items: center;
-
-        .pf-gcard-body { padding-top: 0; }
-    }
+/* Own name in author lists: ink text with a blue underline, still Regular */
+body.layout-portfolio :is(.pf-pub-me, .pf-cv-me) {
+    color: var(--pf-ink);
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-color: var(--pf-blue);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.22em;
+    text-decoration-skip-ink: none;
 }

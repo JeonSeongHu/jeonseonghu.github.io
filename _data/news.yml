@@ -11,9 +11,10 @@
 - date: "2026.12"
   category: Paper
   text: '<b>WoRV-0</b> was released on <span class="v">arXiv</span>.'
-  detail: 'WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations'
+  detail: 'Technical report. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations'
   links:
     - { label: paper, url: "https://arxiv.org/abs/2612.47164" }
+    - { label: project, url: "https://worv-ai.github.io/worv-0/" }
     - { label: code, url: "https://github.com/worv-ai/WoRV-0" }
 
 - date: "2026.12"

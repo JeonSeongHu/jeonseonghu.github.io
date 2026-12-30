@@ -6,16 +6,16 @@
 # Teasers are Figure 1 of the local Overleaf clones.
 # coming_soon: true marks a paper with no public link yet.
 
-# ◆ marks core contributors, as in the paper. Add project_link
-# https://worv-ai.github.io/worv-0/ once the page is live (404 on 2026-12-30).
+# Technical report. ◆ marks core contributors, as in the paper.
 - short_title: "WoRV-0"
   title: "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations"
   authors: "Suhwan Choi<sup>◆</sup>, Jaeyoon Jung<sup>◆</sup>, Seonghu Jeon<sup>◆</sup>, Woojin Cheong<sup>◆</sup>, MinSeo Kim<sup>◆</sup>, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim†, Youngjae Yu†, Sunghwan Hong<sup>◆</sup>†, Yunsung Lee<sup>◆</sup>†"
-  venue: "arXiv 2026"
+  venue: "Technical Report 2026"
   year: "2026"
   featured: true
   image: "/assets/images/projects/worv0-teaser.webp"
   link: "https://arxiv.org/abs/2612.47164"
+  project_link: "https://worv-ai.github.io/worv-0/"
   code: "https://github.com/worv-ai/WoRV-0"
 
 - short_title: "COOK-E"
