@@ -14,7 +14,6 @@
     var years = slice(list.querySelectorAll('.pf-nyear'));
     var toggle = section.querySelector('[data-news-toggle]');
     var label = toggle ? toggle.querySelector('[data-label]') : null;
-    var collapseBtn = section.querySelector('[data-news-collapse]');
     var pills = slice(section.querySelectorAll('.pf-pill-f'));
     var filter = 'all';
     var open = [];
@@ -97,11 +96,11 @@
         render();
       });
     });
-    if (toggle) toggle.addEventListener('click', function () { setExpanded(!expanded); });
-    if (collapseBtn) {
-      collapseBtn.addEventListener('click', function () {
-        setExpanded(false);
-        if (section.getBoundingClientRect().top < 0) section.scrollIntoView({ block: 'start' });
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        var collapsing = expanded;
+        setExpanded(!expanded);
+        if (collapsing && section.getBoundingClientRect().top < 0) section.scrollIntoView({ block: 'start' });
       });
     }
 

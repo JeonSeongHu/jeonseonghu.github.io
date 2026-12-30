@@ -432,14 +432,18 @@
 .pf-nticker { display: none; }
 
 #news.is-collapsible {
-    .pf-ntoggle--head { display: inline-flex; flex: none; }
+    /* title, ticker and toggle share the first line; the pills wrap below it,
+       so the toggle stays in the same spot whether folded or open */
+    .pf-hhead { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    .pf-nhead-right { display: contents; }
+    .pf-pills { order: 3; flex-basis: 100%; }
+    .pf-ntoggle--head { display: inline-flex; flex: none; order: 2; margin-left: auto; }
     &:not(.is-expanded) {
         .pf-hhead { margin-bottom: 0; gap: 24px; }
         .pf-pills,
         .pf-nfull { display: none; }
         .pf-nticker { display: block; }
     }
-    &.is-expanded .pf-ntoggle--head { display: none; }
 }
 
 .pf-nticker {
@@ -907,7 +911,7 @@
 
     .pf-hhead--row { flex-direction: column; align-items: flex-start; gap: 12px; }
     .pf-nhead-right { justify-content: flex-start; }
-    #news.is-collapsible:not(.is-expanded) .pf-hhead--row { flex-direction: row; align-items: center; }
+    #news.is-collapsible .pf-hhead--row { flex-direction: row; align-items: center; }
 
     .pf-hcard { padding: 18px; }
     .pf-hcard-term { font-size: 17px; }
@@ -1002,4 +1006,26 @@
     .pf-xrow-bullets { display: none; }
     .pf-xrow.is-open .pf-xrow-bullets { display: block; }
     .pf-xrow-bullets li { font-size: 14px; }
+}
+
+/* Core contributor mark in author lists */
+.pf-pub-authors sup,
+.pf-gcard-authors sup {
+    font-size: 0.5em;
+    line-height: 0;
+    vertical-align: 0.6em;
+}
+
+/* With an odd number of cards, the first one spans both gallery columns:
+   teaser on the left column, text on the right. */
+@media (min-width: 641px) {
+    .pf-gallery > .pf-gcard:first-child:nth-last-child(odd) {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        align-items: center;
+
+        .pf-gcard-body { padding-top: 0; }
+    }
 }

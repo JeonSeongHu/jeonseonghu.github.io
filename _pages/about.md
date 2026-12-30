@@ -79,9 +79,6 @@ lang: en
 		</li>
 		{% endfor %}
 	</ol>
-	<div class="pf-ntoggle-row">
-		<button type="button" class="pf-ntoggle" data-news-collapse aria-controls="news-all"><span>Show less</span>{% include icon.html name="chevron-down" size=16 %}</button>
-	</div>
 	</div>
 </section>
 
@@ -93,7 +90,7 @@ lang: en
 
 	{% assign pubs = site.projects | where: "type", "publication" | sort: "date" | reverse %}
 	{% assign feat = site.data.upcoming | where: "featured", true %}
-	{% assign pub_slots = 6 | minus: feat.size %}
+	{% assign pub_slots = 7 | minus: feat.size %}
 	<div class="pf-gallery">
 		{% for pub in feat %}
 		{% assign main_link = pub.project_link | default: pub.link %}

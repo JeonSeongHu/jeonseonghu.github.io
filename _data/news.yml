@@ -10,10 +10,37 @@
 
 - date: "2026.12"
   category: Paper
+  text: '<b>WoRV-0</b> was released on <span class="v">arXiv</span>.'
+  detail: 'WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations'
+  links:
+    - { label: paper, url: "https://arxiv.org/abs/2612.47164" }
+    - { label: code, url: "https://github.com/worv-ai/WoRV-0" }
+
+- date: "2026.12"
+  category: Paper
+  text: '<b>COOK-E</b> was released on <span class="v">arXiv</span>.'
+  detail: 'COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks'
+  links:
+    - { label: paper, url: "https://arxiv.org/abs/2612.27404" }
+    - { label: project, url: "https://worv-ai.github.io/COOK-E/" }
+    - { label: code, url: "https://github.com/worv-ai/COOK-E" }
+
+- date: "2026.12"
+  category: Paper
+  text: '<b>CollaParte</b> was released on <span class="v">arXiv</span>.'
+  detail: 'Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners'
+  links:
+    - { label: paper, url: "https://arxiv.org/abs/2612.17541" }
+    - { label: project, url: "https://worv-ai.github.io/collaparte/" }
+    - { label: code, url: "https://github.com/worv-ai/collaparte" }
+
+- date: "2026.12"
+  category: Paper
   text: '<b>UCD</b> was released on <span class="v">arXiv</span>.'
   detail: 'Unified Continuous Diffusion for Multimodal Modeling'
   links:
     - { label: paper, url: "https://arxiv.org/abs/2612.06732" }
+    - { label: project, url: "https://cvlab-kaist.github.io/Unified-Continuous-Diffusion/" }
 
 - date: "2026.10"
   category: Education
